@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import App from "@/components/band/App";
 import TextType from "@/components/band/TextType";
 
-const skills = ["Typescript", "React.js", "Tailwind"];
+const skills = ["PHP", "MySQL"];
 
 type HeroProps = {
   showApp: boolean;
@@ -118,7 +118,7 @@ export default function Hero({ showApp }: HeroProps) {
               marginBottom: 0,
             }}
           >
-            Frontend
+            TECHNICAL
           </motion.h1>
 
           <motion.h1
@@ -142,7 +142,7 @@ export default function Hero({ showApp }: HeroProps) {
               marginBottom: 24,
             }}
           >
-            Developer
+            WRITER
           </motion.h1>
         </div>
 
@@ -162,7 +162,7 @@ export default function Hero({ showApp }: HeroProps) {
             }}
           >
             <TextType
-              text={["Junior Programmer", "fresh Graduate", "Happy coding!"]}
+              text={["Technical Writer", "System Analyst", "Happy writing!"]}
               typingSpeed={75}
               pauseDuration={1500}
               showCursor
@@ -197,9 +197,9 @@ export default function Hero({ showApp }: HeroProps) {
               textWrap: "pretty",
             }}
           >
-            Menciptakan website modern dengan tampilan clean, responsif, dan
-            elegan. Mengubah ide dan desain menjadi pengalaman digital yang
-            menarik dan mudah digunakan.
+            Menyusun dokumentasi teknis yang jelas, terstruktur, dan mudah
+            dipahami. Mengubah konsep sistem yang kompleks menjadi panduan
+            tulisan yang komprehensif dan akurat.
           </p>
         </motion.div>
 

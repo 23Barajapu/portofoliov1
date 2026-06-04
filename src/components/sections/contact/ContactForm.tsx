@@ -44,26 +44,26 @@ const socialLinks = [
     title: 'Instagram',
     user: '@instagram',
     icon: FaInstagram,
-    link: 'https://www.instagram.com/itsmeikky_12?igsh=ZHFpMTJ1bHQzeDAx',
+    link: 'https://www.instagram.com/bungasbrn__/',
   },
-  {
-    title: 'Youtube',
-    user: '@youtube',
-    icon: FaYoutube,
-    link: 'https://youtube.com/@zettaajah?si=QRjJGD4zCQG8aIHX',
-  },
+  // {
+  //   title: 'Youtube',
+  //   user: '@youtube',
+  //   icon: FaYoutube,
+  //   link: 'https://youtube.com/@zettaajah?si=QRjJGD4zCQG8aIHX',
+  // },
   {
     title: 'Github',
     user: '@github',
     icon: FaGithub,
-    link: 'https://github.com/RifqiMuhammadAliya12',
+    link: 'https://github.com/Bungassa',
   },
-  {
-    title: 'TikTok',
-    user: '@tiktok',
-    icon: FaTiktok,
-    link: 'https://www.tiktok.com/@itsme.ikky_?_r=1&_t=ZS-95yAYr5PHUb',
-  },
+  // {
+  //   title: 'TikTok',
+  //   user: '@tiktok',
+  //   icon: FaTiktok,
+  //   link: 'https://www.tiktok.com/@itsme.ikky_?_r=1&_t=ZS-95yAYr5PHUb',
+  // },
 ]
 
 export default function ContactForm() {

@@ -172,9 +172,9 @@ export default function About() {
                   color: "var(--text-primary)",
                 }}
               >
-                <div>Rifqi</div>
-                <div>Muhammad</div>
-                <div>Aliya</div>
+                <div>Bunga</div>
+                <div>Sabrina</div>
+                <div>Arini</div>
               </div>
             </motion.div>
 
@@ -198,10 +198,11 @@ export default function About() {
                 maxWidth: isMobile ? "100%" : "490px",
               }}
             >
-              Fresh Graduate SMK Rekayasa Perangkat Lunak lulusan 2026 dengan
-              passion di bidang frontend development dan UI modern. Berfokus
-              pada pembuatan website clean, responsif, dan visual yang kuat
-              untuk menghadirkan pengalaman digital yang optimal.
+              Mahasiswa aktif program studi D3 Sistem Informasi semester 4 di Politeknik Negeri Subang yang memiliki minat di bidang
+              teknologi informasi dan komputer, khususnya pengolahan data dan pengembangan website. Memiliki kemampuan dasar dalam
+              pemrograman, basis data serta pengembangan sistem berbasis web menggunakan laravel dan MySql. Pernah memiliki pengalaman
+              mengerjakan beberapa project yang berhubungan dengan pembuatan website dan pengelolaan sistem informasi sebagai bagian dari
+              pembelajaran maupun tugas perkuliahan. 
             </motion.p>
 
             {/* QUOTE */}
